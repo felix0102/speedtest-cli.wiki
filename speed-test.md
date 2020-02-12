@@ -8,9 +8,10 @@
 - 通过 wget -O speedtest-cli https://raw.githubusercontent.com/felix0102/speedtest-cli/master/speedtest.py
 可以得到该脚本的最新版本。
 - chmod +x speedtest-cli 命令，让该脚本变为可执行脚本。
-- 运行 python speedtest-cli，该脚本会自动测试本地网络到OCI 11个不同region的网络速度，然后选择一个最快的Region进行下载速度测试和上传速度测试。
-- 运行 python speedtest-cli --list 会列出已经配置好OCI网络测试服务器的Region信息。
-- 运行 python speedtest-cli --server 9会单独测试OCI服务器ID编号为9的网络速度。 
+- 运行 ./speedtest-cli，该脚本会自动测试本地网络到OCI 11个不同region的网络速度，然后选择一个最快的Region进行下载速度测试和上传速度测试。
+- 运行 ./speedtest-cli --list 会列出已经配置好OCI网络测试服务器的Region信息。
+- 运行 ./speedtest-cli --server 9会单独测试OCI服务器ID编号为9的网络速度。 
 ### Windows 环境
 - 如果Windows没有安装Python环境，请下载[Python3.7](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe) 然后再运行该脚本。
 - 通过该[链接](https://raw.githubusercontent.com/felix0102/speedtest-cli/master/speedtest.py)得到该脚本。
+- 运行python speedtest.py 进行网速测试。
