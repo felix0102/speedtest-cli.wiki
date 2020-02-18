@@ -15,3 +15,7 @@
 - 如果Windows没有安装Python环境，请下载[Python3.7](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe) 然后再运行该脚本。
 - 通过该[链接](https://raw.githubusercontent.com/felix0102/speedtest-cli/master/speedtest.py)得到该脚本。
 - 运行python speedtest.py 进行网速测试。
+
+
+### Reference Link
+- https://cloudharmony.com/speedtest-for-oracle
