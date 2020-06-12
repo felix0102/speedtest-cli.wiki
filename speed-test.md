@@ -16,6 +16,8 @@
 - 通过该[链接](http://140.238.6.13/speedtest/speedtest-cli.py)得到该脚本。
 - 将speedtest-cli.py文件保存到你的电脑的里面。
 - 在cmd命令行里面，运行python speedtest-cli.py 进行网速测试。
+- 在cmd命令行里面，运行python speedtest-cli.py --list 会列出已经配置好OCI网络测试服务器的Region信息。
+- 在cmd命令行里面，运行python speedtest-cli.py --server 9会单独测试OCI服务器ID编号为9的网络速度
 - 设置windows10下双击执行python文件: 选择一个.Py文件，右键打开方式=》选择其他应用=》找到python目录下的python.exe确定即可
 
 
