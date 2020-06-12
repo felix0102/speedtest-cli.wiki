@@ -5,7 +5,7 @@
 ### 具体该脚本的使用：
 - 该脚本是Python脚本，能在python2.4到3.8的环境下运行，要运行该脚本请先安装Python环境。
 ### 是Mac或Linux环境
-- 通过 wget -O speedtest-cli http://140.238.6.13/speedtest/speedtest-cli.py
+- 通过 wget -O speedtest-cli.py http://140.238.6.13/speedtest/speedtest-cli.py
 可以得到该脚本的最新版本。
 - chmod +x speedtest-cli.py 命令，让该脚本变为可执行脚本。
 - 运行 ./speedtest-cli.py，该脚本会自动测试本地网络到OCI 12个不同region的网络速度，然后选择一个最快的Region进行下载速度测试和上传速度测试。
