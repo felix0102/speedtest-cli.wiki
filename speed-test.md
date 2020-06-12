@@ -23,3 +23,4 @@
 
 ### Reference Link
 - https://cloudharmony.com/speedtest-for-oracle
+- https://tools.ipip.net/ping.php
