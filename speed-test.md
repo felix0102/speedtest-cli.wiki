@@ -12,7 +12,20 @@
 - 运行 ./speedtest-cli.py --list 会列出已经配置好OCI网络测试服务器的Region信息。
 - 运行 ./speedtest-cli.py --server 9会单独测试OCI服务器ID编号为9的网络速度。 
 ### Windows 环境
-- 如果Windows没有安装Python环境，请下载[Python3.7](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe) 然后再运行该脚本。
+- 如果Windows没有安装Python环境，请下载[Python3.7](https://www.python.org/ftp/python/3.7.0/python-3.7.0-amd64.exe) 然后安装Python3.7。
+```
+安装python
+安装过程中需注意：
+1.勾上Add Python 3.7 to PATH
+2.安装完整版
+安装成功后，打开命令提示符窗口，敲入python后，会出现：
+python
+Python 3.7.0 (v3.8.1:1b293b6006, Dec 18 2019, 14:08:53)
+[Clang 6.0 (clang-600.0.57)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>>
+```
+
 - 通过该[链接](http://140.238.6.13/speedtest/speedtest-cli.py)得到该脚本。
 - 将speedtest-cli.py文件保存到你的电脑的里面。
 - 在cmd命令行里面，运行python speedtest-cli.py 进行网速测试。
