@@ -7,7 +7,7 @@ IP  | ping  |说明
 140.238.6.13 | 245.534 |speed test vm
 140.238.22.134 |67.709 | 中建三公局 韩国代理
 
-### 0508 traceroute
+### 0508 traceroute 140.238.6.13
 ```
 2	bogon
 3	bogon
@@ -26,7 +26,7 @@ IP  | ping  |说明
 16	140.91.214.11	ORACLE-BMC-31898 / AS31898
 17	140.238.6.13	ORACLE-BMC-31898 / AS31898
 ```
-### 0721 traceroute
+### 0721 traceroute 140.238.6.13
 ```
 2	bogon
 3	bogon
