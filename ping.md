@@ -7,7 +7,7 @@ IP  | ping  |说明
 140.238.6.13 | 245.534 |speed test vm
 140.238.22.134 |67.709 | 中建三公局 韩国代理
 
-### 0508 traceroute 140.238.6.13
+### 0508 traceroute 140.238.6.13 68ms
 ```
 2	bogon
 3	bogon
@@ -26,7 +26,7 @@ IP  | ping  |说明
 16	140.91.214.11	ORACLE-BMC-31898 / AS31898
 17	140.238.6.13	ORACLE-BMC-31898 / AS31898
 ```
-### 0721 traceroute 140.238.6.13
+### 0721 traceroute 140.238.6.13 245.534ms
 ```
 2	bogon
 3	bogon
@@ -42,4 +42,26 @@ IP  | ping  |说明
 13	kinx-inc.10gigabitethernet2-4.core1.hkg1.he.net
 14	140.91.214.11	ORACLE-BMC-31898 / AS31898
 15	140.238.6.13	ORACLE-BMC-31898 / AS31898
+```
+
+### 0721 traceroute 140.238.22.134  67.709ms
+
+```
+2	bogon
+3	bogon
+4	123.126.27.37	China Unicom Beijing Province Network / AS4808
+5	61.148.6.161	China Unicom Beijing Province Network / AS4808
+6	124.65.194.9	China Unicom Beijing Province Network / AS4808
+7	*
+8	219.158.9.42	CHINA UNICOM China169 Backbone / AS4837
+9	202.97.17.145	Chinanet / AS4134
+10	202.97.63.213	Chinanet / AS4134
+11	*
+12	*
+13	*
+14	*
+15	*
+16	203.195.115.18	China Telecom Next Generation Carrier Network / AS4809
+17	140.91.214.13	ORACLE-BMC-31898 / AS31898
+18	140.238.22.134	ORACLE-BMC-31898 / AS31898
 ```
