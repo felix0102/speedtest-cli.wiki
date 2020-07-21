@@ -26,3 +26,20 @@ IP  | ping  |说明
 16	140.91.214.11	ORACLE-BMC-31898 / AS31898
 17	140.238.6.13	ORACLE-BMC-31898 / AS31898
 ```
+### 0721 traceroute
+```
+2	bogon
+3	bogon
+4	114.244.94.249	China Unicom Beijing Province Network / AS4808
+5	61.148.156.253	China Unicom Beijing Province Network / AS4808
+6	124.65.194.173	China Unicom Beijing Province Network / AS4808
+7	*
+8	219.158.8.114	CHINA UNICOM China169 Backbone / AS4837
+9	219.158.20.222	CHINA UNICOM China169 Backbone / AS4837
+10	219.158.102.158	CHINA UNICOM China169 Backbone / AS4837
+11	100ge12-2.core1.lax2.he.net
+12	*
+13	kinx-inc.10gigabitethernet2-4.core1.hkg1.he.net
+14	140.91.214.11	ORACLE-BMC-31898 / AS31898
+15	140.238.6.13	ORACLE-BMC-31898 / AS31898
+```
