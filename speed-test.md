@@ -37,3 +37,4 @@ Type "help", "copyright", "credits" or "license" for more information.
 ### Reference Link
 - https://cloudharmony.com/speedtest-for-oracle
 - https://tools.ipip.net/ping.php
+- https://www.feitsui.com/zh-hans/cloud/azure
